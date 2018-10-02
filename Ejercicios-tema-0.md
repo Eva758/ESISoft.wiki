@@ -1,4 +1,5 @@
-ORGANIZACIONES.
+* * * ORGANIZACIONES
+
 ISO(organización internacional de normalización): es una organización para la creación de estándares internacionales compuesta por diversas organizaciones nacionales de estandarización. Fue creada el 23 de febrero de 1947 en Londres, Reino Unido.
 
 ACM (Association for Computing Machinery): es una organización a nivel mundial que reúne a los profesionales, estudiantes, investigadores y personas interesadas en ciencias de la computación. Fue fundada en 1947.
@@ -10,7 +11,7 @@ ASQ (American Society for Quality) : la Sociedad Americana para la Calidad, ante
 
 SEI (Software Engineering Institute): es un instituto federal estadounidense de investigación y desarrollo, fundado por Congreso de los Estados Unidos en 1984 para desarrollar modelos de evaluación y mejora en el desarrollo de software, que dieran respuesta a los problemas que generaba al ejército estadounidense la programación e integración de los sub-sistemas de software en la construcción de complejos sistemas militares.
 
-EMPRESAS
+* * * EMPRESAS
 IBM (International Business Machines Corporation): es una empresa multinacional estadounidense de tecnología y consultoría que fabrica y comercializa hardware y software para computadoras, y ofrece servicios de infraestructura, alojamiento de Internet y consultoría en diversos aspectos informáticos, desde computadoras centrales hasta nanotecnología
 
 
