@@ -5,7 +5,7 @@ Guión
 3. Versión 1.0 de los Ejercicios del Tema 1.01
 4. Versión 2.0 de los Ejercicios del Tema 1.01
 5. Versión 1.0 de los Ejercicios del Tema 2.01
-6. Versión 2.0 de los Ejercicios del Tema 2.01
+6. Versión 2.1 de los Ejercicios del Tema 2.01
 7. Versión 1.0 de los Ejercicios del Tema 2.02
 8. Versión 1.0 de los Ejercicios del Tema 3.
 9. Especificación de los requisitos de usuario del proyecto.
