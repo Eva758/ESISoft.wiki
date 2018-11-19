@@ -6,8 +6,7 @@ Guión
 5. Ejercicios tema 2:E.02.02.Ejercicios sobre Evaluación y Mejora de Procesos Software
 6. Ejercicios ampliación: ejercicios realizados en clase.
 7. 1.0 Planificación del Proceso Unificado de Desarrollo: primera versión del proceso Unificado de Desarrollo. Este es el modelo que hemos seguido.
-
-7.2.0 Planificación del Proceso Unificado de Desarrollo: segunda versión del proceso Unificado de Desarrollo.
+7. 2.0 Planificación del Proceso Unificado de Desarrollo: segunda versión del proceso Unificado de Desarrollo.
 8. Primera versión planificación cliente-servidor del Proceso Unificado de Desarrollo: hicimos la versión de nuestro proyecto de un Proceso Unificado cliente-servidor, pero no es el modelo que hemos seguido.
 9. 2.0 Planificación del Proceso Unificado de Desarrollo: versión definitiva y acoplada a los tiempos que hemos tardado a realizar los items.
 10. Gestión de calidad: definido en qué nivel se encuentra la empresa y por qué
