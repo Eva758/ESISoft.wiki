@@ -5,6 +5,7 @@ Guión
 4. Ejercicios tema 2:E.02.01 Modelo de Calidad de Producto Software.
 5. Ejercicios tema 2:E.02.02.Ejercicios sobre Evaluación y Mejora de Procesos Software
 6. Ejercicios ampliación: ejercicios realizados en clase.
+   Requisitos: aquí se especifica los requisitos de la práctica que debemos tener en cuenta para la creación del software.
 7. 1.0 Planificación del Proceso Unificado de Desarrollo: primera versión del proceso Unificado de Desarrollo. Este es el modelo que hemos seguido.
 7. 2.0 Planificación del Proceso Unificado de Desarrollo: segunda versión del proceso Unificado de Desarrollo.
 8. Primera versión planificación cliente-servidor del Proceso Unificado de Desarrollo: hicimos la versión de nuestro proyecto de un Proceso Unificado cliente-servidor, pero no es el modelo que hemos seguido.
